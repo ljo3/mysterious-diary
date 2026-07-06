@@ -1,0 +1,4 @@
+# Cloudflare local dev secrets — never commit your real key
+.dev.vars
+.wrangler/
+node_modules/
